@@ -1,0 +1,205 @@
+(footprint "S1VB60"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at -3.30679 -0.16834 90)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "8bfac8da-f26d-46b1-b9d4-d4c6c402da17")
+		(effects
+			(font
+				(size 1.3 1.3)
+				(thickness 0.254)
+			)
+		)
+	)
+	(property "Value" "S1VB60"
+		(at -0.71581 -4.443645 90)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "467840c8-d476-49d3-bb82-c7c35443f32a")
+		(effects
+			(font
+				(size 1.3 1.3)
+				(thickness 0.254)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "5886d55a-b80a-4bbd-962d-f5dc6f31478e")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "78ed9c07-7392-439e-bb71-13227bede9f7")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(sheetname "WELDER_POWER")
+	(sheetfile "WELDER_POWER.kicad_sch")
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -2.1844 2.3114)
+		(end -2.1844 -2.3114)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "e2061cbb-0077-40bc-93e4-6011e02bef56")
+	)
+	(fp_line
+		(start 14.2494 -2.3114)
+		(end -2.1844 -2.3114)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "7db1bef5-d8d7-43ad-bbb3-5dfed28b0fee")
+	)
+	(fp_line
+		(start 14.2494 2.3114)
+		(end -2.1844 2.3114)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "91a1b9d8-d8b3-4c8b-8fca-7e0103bd8769")
+	)
+	(fp_line
+		(start 14.2494 2.3114)
+		(end 14.2494 -2.3114)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "107fe57c-d90b-492d-92b2-395289d8d861")
+	)
+	(fp_line
+		(start 14.2621 -1.7018)
+		(end -2.1844 -1.7018)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "e1b6609e-dbf0-4894-a109-17d7825d0c4c")
+	)
+	(fp_line
+		(start -2.1844 2.3114)
+		(end -2.1844 -2.3114)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "User.1")
+		(uuid "e41f0241-aef1-4234-acfe-45f960b42b09")
+	)
+	(fp_line
+		(start 14.2494 -2.3114)
+		(end -2.1844 -2.3114)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "User.1")
+		(uuid "3d024e16-9ff8-4827-9f50-0ba87ce14897")
+	)
+	(fp_line
+		(start 14.2494 -1.7018)
+		(end -2.1844 -1.7018)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "User.1")
+		(uuid "4527ef33-f6da-434a-8164-46f45b3aa016")
+	)
+	(fp_line
+		(start 14.2494 2.3114)
+		(end -2.1844 2.3114)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "User.1")
+		(uuid "197553ed-cada-4214-a853-53b7902f52c2")
+	)
+	(fp_line
+		(start 14.2494 2.3114)
+		(end 14.2494 -2.3114)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "User.1")
+		(uuid "9a4c996c-d651-4e6e-a5f2-6044c90ebaac")
+	)
+	(fp_text user "BD/S1VB60"
+		(at -3.44424 3.29318 0)
+		(unlocked yes)
+		(layer "User.1")
+		(uuid "7b2e3f4c-2a16-48a3-985d-848bba2b8799")
+		(effects
+			(font
+				(size 1.3 1.3)
+				(thickness 0.2032)
+			)
+			(justify left bottom)
+		)
+	)
+	(pad "1" thru_hole rect
+		(at 0 0)
+		(size 2.19964 2.19964)
+		(drill 0.96012)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "dbdaf53e-877b-46ab-9a08-84119c7827da")
+	)
+	(pad "2" thru_hole circle
+		(at 4.0005 0)
+		(size 2.19964 2.19964)
+		(drill 0.96012)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(thermal_bridge_angle 90)
+		(uuid "218ac870-73d3-4705-9c93-684bebfb0b65")
+	)
+	(pad "3" thru_hole circle
+		(at 8.001 0.0127)
+		(size 2.19964 2.19964)
+		(drill 0.96012)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(thermal_bridge_angle 90)
+		(uuid "e323e3ca-c66d-4495-8b5b-0dd7a9c36a15")
+	)
+	(pad "4" thru_hole circle
+		(at 12.0015 0)
+		(size 2.19964 2.19964)
+		(drill 0.96012)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(thermal_bridge_angle 90)
+		(uuid "494b784f-b8ea-4ce9-84f3-5fad099fcec9")
+	)
+	(embedded_fonts no)
+)

@@ -1,0 +1,98 @@
+(footprint ".050"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at -4.77608 9.716545 90)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "26418347-9fa8-4a11-9648-2430fc8252f0")
+		(effects
+			(font
+				(size 1.3 1.3)
+				(thickness 0.254)
+			)
+		)
+	)
+	(property "Value" "3300uF/35V"
+		(at -0.71581 -7.617625 90)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "66e96dd4-95f1-4970-971f-f91647f411e8")
+		(effects
+			(font
+				(size 1.3 1.3)
+				(thickness 0.254)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "e920a0be-a889-4359-9a83-72084591f9dd")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "6507f585-1d3f-4aa1-acd1-cb228dc10459")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(sheetname "WELDER_POWER")
+	(sheetfile "WELDER_POWER.kicad_sch")
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_circle
+		(center 5.08 0)
+		(end -6.1722 0)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "9d0fdcce-dce0-41bb-8521-3ba1c5ff6572")
+	)
+	(fp_text user "CYL/D.886/LS.400/.050"
+		(at 1.40166 2.86138 0)
+		(unlocked yes)
+		(layer "User.1")
+		(uuid "e3803192-b49f-4283-844b-37883335f225")
+		(effects
+			(font
+				(size 1.3 1.3)
+				(thickness 0.2032)
+			)
+			(justify left bottom)
+		)
+	)
+	(pad "1" thru_hole rect
+		(at 0 0)
+		(size 2.54 2.54)
+		(drill 1.4986)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "1a143334-621c-4590-a0ae-e30bf1dfa12a")
+	)
+	(pad "2" thru_hole circle
+		(at 10.16 0)
+		(size 2.54 2.54)
+		(drill 1.4986)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(thermal_bridge_angle 90)
+		(uuid "3113d5b4-a918-4ae6-b32d-eb3814de2271")
+	)
+	(embedded_fonts no)
+)
